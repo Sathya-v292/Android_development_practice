@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/trade"
+    >
+
+    <ImageView
+        android:id="@+id/imageback"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:background="@drawable/ic_launcher_background"
+        android:layout_centerVertical="true"/>
+    <TextView
+        android:id="@+id/textdevolop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="10dp"
+        android:layout_toRightOf="@+id/imageback"
+        android:text="developed by sathya  android deveoper"
+        android:textSize="16sp"
+        android:textStyle="bold|italic" />
+
+
+</RelativeLayout>

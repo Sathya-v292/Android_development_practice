@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".register">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/moivelistlayout"
+        android:layout_marginTop="20dp">
+        <CheckBox
+            android:id="@+id/checkboxgoat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="80dp"
+            android:checked="true"
+            android:text="Goat"
+            android:textSize="20dp" />
+        <CheckBox
+            android:id="@+id/checkboxmatrix"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="80dp"
+            android:layout_toEndOf="@+id/checkboxgoat"
+            android:checked="false"
+            android:text="matrix"
+            android:textSize="20dp" />
+
+        <CheckBox
+            android:id="@+id/checkboxbeast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="80dp"
+            android:layout_toEndOf="@+id/checkboxmatrix"
+            android:checked="true"
+            android:text="beast"
+            android:textSize="20sp" />
+
+
+    </RelativeLayout>
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/marritalstatus"
+        android:layout_below="@id/moivelistlayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="30dp"
+        android:orientation="horizontal">
+        <RadioButton
+            android:id="@+id/radiobtnmarried"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentBottom="true"
+            android:checked="true"
+            android:text="married"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radiobtnrelationship"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:layout_toEndOf="@+id/radiobtnsingle"
+            android:text="in a relationship"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/radiobtnsingle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="15dp"
+            android:layout_toEndOf="@+id/radiobtnrelationship"
+            android:checked="true"
+            android:text="single"
+            android:textSize="15sp" />
+
+
+    </RadioGroup>
+
+    <ProgressBar
+        android:id="@+id/progressbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_below="@id/marritalstatus"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="71dp"
+        android:layout_marginRight="20dp"
+        android:max="100"
+        android:visibility="visible"></ProgressBar>
+
+    <Spinner
+        android:id="@+id/studentspinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/progressbar"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="58dp"
+        android:layout_marginEnd="147dp"
+        android:entries="@array/students" />
+
+    <ListView
+        android:id="@+id/citiesview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/studentspinner"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="94dp"
+        android:layout_marginEnd="-8dp" />
+
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">firstapp</string>
+    <string name="hello_friends">hello</string>
+    <string-array name="students">
+        <item>alice</item>
+        <item>bob</item>
+        <item>emilye</item>
+        <item>swetha</item>
+        <item>smith</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
